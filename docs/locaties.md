@@ -1,17 +1,18 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+[lorem ipsum].
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Winterfell
 
-## VUL AAN
+[lorem ipsum]
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## Casterly Rock
 
-## VUL AAN
+[lorem ipsum]
 
-VUL AAN
+## Dragonstone
+[lorem ipsum]
 
-## VUL AAN
+## The Wall (Castle Black)
 
-VUL AAN
+[lorem ipsum]
